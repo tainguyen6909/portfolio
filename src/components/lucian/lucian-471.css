@@ -27,8 +27,7 @@
   box-shadow: 0 0 0 1px var(--ux-line-2), 0 1px 2px var(--ux-shadow),
     0 14px 30px -20px var(--ux-shadow-strong);
   transform: scale(var(--u471-k));
-  transition: transform 0.5s cubic-bezier(0.34, 1.7, 0.5, 1),
-    box-shadow 0.35s var(--ux-ease), color 0.2s;
+  transition: transform 0.24s var(--ux-ease), box-shadow 0.24s var(--ux-ease), color 0.2s var(--ux-ease);
 }
 
 .u471-b:hover {
@@ -46,12 +45,11 @@
 .u471-b.is-hit {
   box-shadow: 0 0 0 1px var(--ux-accent), 0 0 0 5px var(--ux-accent-soft),
     0 16px 32px -20px var(--ux-shadow-strong);
-  transition: transform 0.5s cubic-bezier(0.34, 1.7, 0.5, 1),
-    box-shadow 0.12s var(--ux-ease), color 0.2s;
+  transition: transform 0.24s var(--ux-ease), box-shadow 0.12s var(--ux-ease), color 0.2s var(--ux-ease);
 }
 
 .u471-b.is-pop {
-  animation: u471-pop 0.55s cubic-bezier(0.34, 1.6, 0.5, 1);
+  animation: u471-pop 0.28s var(--ux-ease);
 }
 
 @keyframes u471-pop {
@@ -80,7 +78,7 @@
   stroke-width: 2;
   stroke-linecap: round;
   opacity: 0.85;
-  transition: transform 0.5s cubic-bezier(0.34, 1.8, 0.5, 1);
+  transition: transform 0.24s var(--ux-ease);
 }
 
 .u471-b.is-hit .u471-ic {
@@ -147,8 +145,7 @@
   line-height: 1;
   font-family: var(--font-mono);
   transform: translateY(0);
-  transition: transform 0.42s cubic-bezier(0.3, 1.9, 0.5, 1), color 0.25s,
-    background-color 0.25s, box-shadow 0.25s;
+  transition: transform 0.22s var(--ux-ease), color 0.2s var(--ux-ease), background-color 0.2s var(--ux-ease), box-shadow 0.2s var(--ux-ease);
 }
 
 .u471-k.is-wide .u471-t {

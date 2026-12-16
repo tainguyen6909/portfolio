@@ -96,7 +96,7 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
   }
 
   return (
-    <div className="mt-6 overflow-hidden rounded-xl border border-line bg-[#07090D]">
+    <div className="-mx-4 mt-6 border-y border-line bg-[#07090D] sm:-mx-8">
       {/* Preview Window Header */}
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line bg-[#0E1219] px-3.5 py-2.5 sm:px-4">
         <div className="flex min-w-0 items-center gap-2">
@@ -161,7 +161,7 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
         role="tabpanel"
         id={`cm-preview-panel-${activeMode}`}
         aria-labelledby={`cm-preview-tab-${activeMode}`}
-        className="p-3 sm:p-5"
+        className="p-0"
       >
         <AnimatePresence mode="wait">
           {activeMode === "pins" && (
@@ -171,9 +171,9 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
               animate={{ opacity: 1, y: 0 }}
               exit={shouldReduceMotion ? undefined : { opacity: 0, y: -4 }}
               transition={{ duration: 0.16 }}
-              className="space-y-3.5"
+              className="divide-y divide-line"
             >
-              <div className="flex flex-col justify-between gap-2.5 sm:flex-row sm:items-center">
+              <div className="flex flex-col justify-between gap-2.5 bg-[#090D14] px-3.5 py-3 sm:flex-row sm:items-center sm:px-5">
                 <div
                   role="group"
                   aria-label={preview.pagesLabel}
@@ -214,7 +214,7 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
               </div>
 
               {/* Proofing Artboard (flat single frame on mobile for maximum artwork width) */}
-              <div className="relative rounded-lg border border-slate-300 bg-[#F4F6F9] p-2.5 text-[#0F172A] sm:p-4">
+              <div className="relative bg-[#F4F6F9] px-3.5 py-3.5 text-[#0F172A] sm:px-5 sm:py-4">
                 {/* Print Crop Marks */}
                 <span
                   aria-hidden="true"
@@ -246,8 +246,11 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
                 </div>
 
                 {/* Bleed Guide + Signage Artwork + Corner Pins */}
-                <div className="relative mt-2.5 rounded border border-dashed border-sky-600/50 p-1.5 sm:mt-3 sm:p-2">
-                  <div className="relative overflow-hidden rounded border border-slate-800 bg-[#0F172A] px-6 py-8 text-center sm:px-10 sm:py-10">
+                <div className="relative mt-3 overflow-hidden bg-[#0F172A] px-6 py-8 text-center sm:px-10 sm:py-10">
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-2 border border-dashed border-sky-400/45"
+                  />
                     <p className="font-display text-base font-bold tracking-tight text-white sm:text-lg">
                       {currentPage.headline}
                     </p>
@@ -288,14 +291,13 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
                         </button>
                       );
                     })}
-                  </div>
                 </div>
               </div>
 
               {/* Active Pin Annotation Inspector */}
               <div
                 aria-live="polite"
-                className="rounded-lg border border-line bg-[#0E1219] p-3.5"
+                className="bg-[#0B1018] px-3.5 py-3.5 sm:px-5"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="font-mono text-xs font-semibold tabular-nums text-[#38BDF8]">
@@ -338,10 +340,10 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
               animate={{ opacity: 1, y: 0 }}
               exit={shouldReduceMotion ? undefined : { opacity: 0, y: -4 }}
               transition={{ duration: 0.16 }}
-              className="space-y-4"
+              className="divide-y divide-line"
             >
-              <div className="grid gap-2.5 sm:grid-cols-3">
-                <div className="rounded-lg border border-line bg-[#0E1219] px-3 py-2.5 font-mono text-xs">
+              <div className="grid divide-y divide-line bg-[#0B1018] sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+                <div className="px-3.5 py-3 font-mono text-xs sm:px-5">
                   <span className="text-ink-subtle">
                     {preview.lockPanel.versionLabel}
                   </span>
@@ -349,7 +351,7 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
                     {preview.lockPanel.version}
                   </p>
                 </div>
-                <div className="rounded-lg border border-line bg-[#0E1219] px-3 py-2.5 font-mono text-xs">
+                <div className="px-3.5 py-3 font-mono text-xs sm:px-5">
                   <span className="text-ink-subtle">
                     {preview.lockPanel.integrityLabel}
                   </span>
@@ -357,7 +359,7 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
                     {preview.lockPanel.hash}
                   </p>
                 </div>
-                <div className="rounded-lg border border-line bg-[#0E1219] px-3 py-2.5 font-mono text-xs">
+                <div className="px-3.5 py-3 font-mono text-xs sm:px-5">
                   <span className="text-ink-subtle">
                     {preview.lockPanel.snapshotLabel}
                   </span>
@@ -367,7 +369,7 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
                 </div>
               </div>
 
-              <div className="rounded-lg border border-line bg-[#0B1018] p-4">
+              <div className="bg-[#07090D] p-4 sm:p-5">
                 <div aria-live="polite">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span
@@ -400,14 +402,14 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
                   </p>
                 </div>
 
-                <div className="mt-4 rounded-md border border-line bg-[#07090D] p-3.5">
+                <div className="mt-4 border-t border-line pt-4">
                   <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-xs text-ink-subtle">
                     <span>{preview.lockPanel.signatureLabel}</span>
                     <span className="text-ink">
                       {preview.lockPanel.signerName}
                     </span>
                   </div>
-                  <div className="mt-2.5 flex h-14 items-center justify-center rounded border border-dashed border-line bg-[#0B1018] px-4">
+                  <div className="mt-2.5 flex h-14 items-center justify-center border border-dashed border-line bg-[#0B1018] px-4">
                     {isLocked ? (
                       <svg
                         viewBox="0 0 240 48"
@@ -469,7 +471,7 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
               animate={{ opacity: 1, y: 0 }}
               exit={shouldReduceMotion ? undefined : { opacity: 0, y: -4 }}
               transition={{ duration: 0.16 }}
-              className="grid items-start gap-4 rounded-lg border border-line bg-[#0B1018] p-4 sm:grid-cols-[156px_1fr]"
+              className="grid items-start gap-5 bg-[#07090D] p-4 sm:grid-cols-[156px_1fr] sm:p-5"
             >
               {/* Crisp 21x21 Synthetic QR Preview Matrix */}
               <div className="mx-auto w-[144px] shrink-0 rounded-lg bg-white p-3 text-[#0F172A] sm:mx-0 sm:w-full">
@@ -542,7 +544,7 @@ export function ChotMauPreview({ preview }: ChotMauPreviewProps) {
 
                 <div
                   aria-live="polite"
-                  className="rounded border border-line bg-[#07090D] px-3 py-2 font-mono text-[0.8125rem] leading-relaxed text-ink-muted"
+                  className="border-l-2 border-[#38BDF8]/50 bg-[#0B1018] px-3 py-2 font-mono text-[0.8125rem] leading-relaxed text-ink-muted"
                 >
                   {isPaid
                     ? preview.paymentPanel.webhookPaid

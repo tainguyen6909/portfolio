@@ -56,7 +56,7 @@ export function FeaturedProject({ data }: FeaturedProjectProps) {
           <span className="inline-flex items-center rounded border border-[#38BDF8]/30 bg-[#38BDF8]/10 px-2.5 py-1 font-mono text-xs font-medium text-[#38BDF8]">
             {data.badge}
           </span>
-          <h3 className="mt-4 text-2xl font-semibold tracking-tight text-ink">
+          <h3 className="mt-4 text-balance text-2xl font-semibold tracking-tight text-ink">
             {data.name}
           </h3>
           <p className="mt-2 text-base font-medium leading-snug text-ink">
@@ -95,7 +95,7 @@ export function FeaturedProject({ data }: FeaturedProjectProps) {
                 {active && (
                   <motion.span
                     layoutId="chotmau-tab-pill"
-                    transition={{ type: "spring", stiffness: 360, damping: 28 }}
+                    transition={{ duration: 0.22, ease: [0.2, 0.8, 0.2, 1] }}
                     className="absolute inset-0 rounded-md bg-[#38BDF8]"
                     aria-hidden="true"
                   />
@@ -122,19 +122,19 @@ export function FeaturedProject({ data }: FeaturedProjectProps) {
               exit={{ opacity: 0, y: -4 }}
               transition={{ duration: 0.16 }}
             >
-              <p className="max-w-[65ch] text-pretty text-base leading-[1.75] text-ink-muted">
+              <p className="max-w-[43ch] text-pretty text-base leading-[1.75] text-ink-muted">
                 {data.summary}
               </p>
 
               <ChotMauPreview preview={data.preview} />
 
-              <div className="mt-6 grid gap-5 border-t border-line pt-5 sm:grid-cols-3">
+              <div className="mt-6 grid gap-5 sm:grid-cols-3">
                 {data.highlights.map((item, idx) => (
                   <div key={idx}>
-                    <h4 className="text-base font-semibold leading-snug text-ink">
+                    <h4 className="text-balance text-base font-semibold leading-snug text-ink">
                       {item.title}
                     </h4>
-                    <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">
+                    <p className="mt-1.5 text-pretty text-sm leading-relaxed text-ink-muted">
                       {item.detail}
                     </p>
                   </div>
@@ -192,7 +192,7 @@ export function FeaturedProject({ data }: FeaturedProjectProps) {
 
               <div
                 aria-live="polite"
-                className="rounded-lg border border-line bg-[#07090D]/80 p-4"
+                className="border-l-2 border-[#38BDF8] bg-[#07090D]/60 py-3.5 pl-4 pr-3"
               >
                 <AnimatePresence mode="wait">
                   <motion.div
@@ -236,7 +236,7 @@ export function FeaturedProject({ data }: FeaturedProjectProps) {
             activeTab === "overview" ? "border-t border-line pt-4" : ""
           }`}
         >
-          <p className="text-sm leading-relaxed text-ink-muted">{data.demoNote}</p>
+          <p className="text-pretty text-sm leading-relaxed text-ink-muted">{data.demoNote}</p>
           <a
             href="#contact"
             className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-md border border-[#38BDF8]/50 bg-[#38BDF8]/10 px-4 text-sm font-semibold text-[#38BDF8] transition-colors hover:bg-[#38BDF8] hover:text-[#07090D]"

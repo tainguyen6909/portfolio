@@ -66,7 +66,7 @@
   opacity: 0;
   transform: scale(1.14);
   transition: opacity 0.3s var(--ux-ease),
-    transform 0.6s cubic-bezier(0.34, 1.6, 0.5, 1);
+    transform 0.32s var(--ux-ease);
 }
 
 .u478-br i {
@@ -200,8 +200,7 @@
   font-size: 0.875rem;
   font-weight: 600;
   overflow: hidden;
-  transition: transform 0.45s cubic-bezier(0.34, 1.7, 0.5, 1),
-    background-color 0.35s var(--ux-ease);
+  transition: transform 0.24s var(--ux-ease), background-color 0.24s var(--ux-ease);
 }
 
 .u478-cp:hover {
@@ -225,8 +224,7 @@
   align-items: center;
   justify-content: center;
   gap: 7px;
-  transition: opacity 0.2s, transform 0.45s cubic-bezier(0.34, 1.6, 0.5, 1),
-    filter 0.2s;
+  transition: opacity 0.2s var(--ux-ease), transform 0.28s var(--ux-ease), filter 0.2s var(--ux-ease);
 }
 
 .u478-cp > span + span {
@@ -254,7 +252,7 @@
 .u478-cp.is-ok {
   background: var(--ux-mint);
   color: #07090d;
-  animation: u478-ok 0.5s cubic-bezier(0.34, 1.7, 0.5, 1);
+  animation: u478-ok 0.28s var(--ux-ease);
 }
 
 @keyframes u478-ok {

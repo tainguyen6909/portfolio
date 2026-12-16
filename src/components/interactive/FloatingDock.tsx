@@ -73,7 +73,7 @@ export function FloatingDock({
               {isActive && (
                 <motion.span
                   layoutId="dock-active-bg"
-                  transition={{ type: "spring", stiffness: 380, damping: 28 }}
+                  transition={{ duration: 0.22, ease: [0.2, 0.8, 0.2, 1] }}
                   className="absolute inset-0 rounded-xl bg-[#38BDF8]"
                   aria-hidden="true"
                 />

@@ -43,8 +43,6 @@ export interface PortfolioContent {
     };
   };
   about: {
-    index: string;
-    label: string;
     title: string;
     paragraphs: string[];
     principlesTitle: string;
@@ -59,8 +57,6 @@ export interface PortfolioContent {
     }[];
   };
   playground: {
-    index: string;
-    label: string;
     title: string;
     subtitle: string;
     welcomeLines: string[];
@@ -91,8 +87,6 @@ export interface PortfolioContent {
     };
   };
   focus: {
-    index: string;
-    label: string;
     title: string;
     areas: {
       number: string;
@@ -113,8 +107,6 @@ export interface PortfolioContent {
     }[];
   };
   projects: {
-    index: string;
-    label: string;
     title: string;
     intro: string;
     moreOnGithubLabel: string;
@@ -214,8 +206,6 @@ export interface PortfolioContent {
     };
   };
   contact: {
-    index: string;
-    label: string;
     title: string;
     body: string;
     note: string;
@@ -317,11 +307,9 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
       },
     },
     about: {
-      index: "02",
-      label: "Về tôi",
       title: "Tôi là ai và đang tập trung vào điều gì",
       paragraphs: [
-        "Tôi làm việc theo hướng kỹ sư sản phẩm toàn diện (end-to-end): từ lúc phác thảo luồng người dùng, thiết kế bảng dữ liệu cho tới khi đóng gói và đưa hệ thống lên server chạy ổn định. Điều tôi ưu tiên là sự chính xác và tin cậy khi ứng dụng đón người dùng và giao dịch thật.",
+        "Tôi làm việc theo hướng kỹ sư sản phẩm toàn diện (end-to-end): từ phác thảo luồng người dùng, thiết kế dữ liệu đến khi đóng gói và vận hành server ổn định. Ưu tiên của tôi là chính xác và tin cậy khi ứng dụng đón người dùng và giao dịch thật.",
         "Công cụ AI giúp dựng bản mẫu ban đầu rất nhanh, nhưng độ bền ở môi trường production vẫn nằm ở nền tảng kỹ thuật: ranh giới phân quyền dữ liệu, webhook thanh toán chống trùng lặp, stream tệp an toàn và kiểm thử tự động.",
         "Tôi ưu tiên đồng hành dài hạn ở vị trí Full-Stack / Product Engineer (Remote hoặc làm việc trực tiếp), đồng thời nhận hợp tác xây dựng MVP từ đầu hoặc gia cố các codebase sẵn có.",
       ],
@@ -358,8 +346,6 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
       ],
     },
     playground: {
-      index: "04",
-      label: "Tương tác",
       title: "Terminal cá nhân",
       subtitle:
         "Gõ lệnh hoặc chạm nhanh các nút bên dưới để khám phá hồ sơ theo cách của một kỹ sư.",
@@ -436,8 +422,6 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
       },
     },
     focus: {
-      index: "03",
-      label: "Chuyên môn",
       title: "Những bài toán tôi làm tốt nhất",
       areas: [
         {
@@ -625,8 +609,6 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
       ],
     },
     projects: {
-      index: "01",
-      label: "Dự án",
       title: "Sản phẩm thực tế tiêu biểu",
       intro:
         "Một dự án cụ thể thể hiện cách tôi giải quyết bài toán từ giao diện, dữ liệu đến thanh toán và triển khai.",
@@ -641,7 +623,7 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
         tagline:
           "Hệ thống duyệt maket PDF, khóa bản in & thu cọc VietQR cho xưởng in ấn",
         summary:
-          "Tôi xây dựng ChốtMẫu để giải quyết tình trạng sai sót tốn kém khi các xưởng in và làm bảng hiệu duyệt file qua tin nhắn rời rạc. Thay vì gửi ảnh qua lại, xưởng gửi một đường link để khách xem PDF nhiều trang, chạm ghim vị trí cần sửa, ký tay khóa phiên bản cuối và đặt cọc qua VietQR.",
+          "Tôi xây dựng ChốtMẫu để giảm sai sót tốn kém khi các xưởng in và bảng hiệu duyệt file qua tin nhắn rời rạc. Thay vì gửi ảnh qua lại, xưởng gửi một link để khách xem PDF nhiều trang, ghim điểm cần sửa, ký tay khóa bản cuối và cọc qua VietQR.",
         highlights: [
           {
             title: "Chốt maket trực quan, giảm sai đơn in",
@@ -651,7 +633,7 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
           {
             title: "Thu cọc tự động & bảo vệ dữ liệu xưởng",
             detail:
-              "Tạo mã VietQR ngay khi duyệt mẫu, tự đối soát giao dịch chống ghi nhận trùng, chặn spam link công khai và chống tràn bộ nhớ khi tải file thiết kế lớn.",
+              "Tạo mã VietQR khi duyệt mẫu, tự đối soát chống ghi trùng, chặn spam link công khai và stream file thiết kế lớn không tràn RAM server.",
           },
           {
             title: "Tự vận hành ổn định, dễ bảo trì",
@@ -707,7 +689,7 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
           "React 19 · Vite 8 · PDF.js / Three.js · Node.js 26 · PostgreSQL 18 · payOS VietQR · Docker & Caddy 2",
         walkthroughCta: "Đặt lịch xem demo trực tiếp",
         demoNote:
-          "Mã nguồn riêng tư · Sẵn sàng demo trực tiếp qua Email hoặc Zalo",
+          "Mã nguồn riêng tư · Demo trực tiếp qua Email / Zalo",
         preview: {
           badge: "Xem trước tương tác",
           url: "chotmau.vn/proof/bhm-0418",
@@ -827,8 +809,6 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
       },
     },
     contact: {
-      index: "05",
-      label: "Liên hệ",
       title: "Kết nối cho công việc hoặc dự án mới",
       body: "Tôi sẵn sàng trao đổi về vai trò Full-Stack / Product Engineer toàn thời gian hoặc đồng hành phát triển MVP và nâng cấp ứng dụng chạy thật.",
       note: "Bạn có thể nhắn trực tiếp qua Email, Zalo hoặc xem mã nguồn trên GitHub.",
@@ -942,8 +922,6 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
       },
     },
     about: {
-      index: "02",
-      label: "About",
       title: "Who I am and what I focus on",
       paragraphs: [
         "I work as an end-to-end product engineer—moving from user flows and database schema design through API implementation, deployment, and production verification. My priority is software that stays accurate and dependable when real users and transactions hit it.",
@@ -965,7 +943,7 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
         {
           id: "handover",
           index: "02",
-          title: "Handover-ready TypeScript & automated checks",
+          title: "Handover-ready TypeScript & tests",
           summary: "Strict typing and automated tests built for maintainability",
           detail:
             "Organize focused typed modules without loose escapes and ship native API suites (node:test) alongside end-to-end Playwright specs so teams inherit clean code.",
@@ -974,7 +952,7 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
         {
           id: "ai-rigor",
           index: "03",
-          title: "AI-assisted speed paired with manual verification",
+          title: "AI speed with manual verification",
           summary: "Move fast with AI slices while auditing architecture by hand",
           detail:
             "Accelerate repetitive feature slices with AI while personally auditing query performance, webhook race conditions, and mobile touch behavior.",
@@ -983,8 +961,6 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
       ],
     },
     playground: {
-      index: "04",
-      label: "Interactive",
       title: "Personal Terminal",
       subtitle:
         "Type a command or tap any quick command below to inspect my profile interactively.",
@@ -1061,8 +1037,6 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
       },
     },
     focus: {
-      index: "03",
-      label: "Focus",
       title: "Where I contribute most",
       areas: [
         {
@@ -1250,8 +1224,6 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
       ],
     },
     projects: {
-      index: "01",
-      label: "Selected Work",
       title: "Representative Production Work",
       intro:
         "A concrete example of how I take a real workflow from UI and database design to billing and deployment.",
@@ -1281,7 +1253,7 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
           {
             title: "Self-hosted reliability & maintainability",
             detail:
-              "Runs cleanly in isolated app/database containers with scheduled backups, automatic HTTPS, live error alerts, and automated tests before every release.",
+              "Runs in isolated app and database containers with scheduled backups, automatic HTTPS, live error alerts, and automated pre-release checks.",
           },
         ],
         architectureHint: "Tap any stage to inspect the data flow",
@@ -1452,8 +1424,6 @@ export const CONTENT: Record<Locale, PortfolioContent> = {
       },
     },
     contact: {
-      index: "05",
-      label: "Contact",
       title: "Let's talk about a role or project",
       body: "I'm open to full-time Full-Stack / Product Engineer roles as well as focused partnerships to build MVPs or harden production applications.",
       note: "Reach out directly via Email or Zalo, or inspect my public code on GitHub.",

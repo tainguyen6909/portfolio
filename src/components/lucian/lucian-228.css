@@ -84,6 +84,7 @@
   font-size: 1rem;
   font-weight: 600;
   line-height: 1.375;
+  text-wrap: balance;
   color: var(--ux-ink);
 }
 

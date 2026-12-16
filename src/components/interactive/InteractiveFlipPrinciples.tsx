@@ -15,7 +15,7 @@ export function InteractiveFlipPrinciples({
 }: InteractiveFlipPrinciplesProps) {
   return (
     <div className="mt-10 border-t border-line pt-8">
-      <h3 className="text-lg font-semibold tracking-tight text-ink sm:text-xl">
+      <h3 className="text-balance text-lg font-semibold tracking-tight text-ink sm:text-xl">
         {title}
       </h3>
       <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">{hint}</p>
@@ -30,13 +30,13 @@ export function InteractiveFlipPrinciples({
               <span className="font-mono text-xs font-semibold text-[#38BDF8]">
                 {item.index}
               </span>
-              <h4 className="mt-2.5 text-base font-semibold leading-snug text-ink">
+              <h4 className="mt-2.5 text-balance text-base font-semibold leading-snug text-ink">
                 {item.title}
               </h4>
-              <p className="mt-2 text-sm font-medium leading-[1.6] text-ink">
+              <p className="mt-2 text-pretty text-sm font-medium leading-[1.6] text-ink">
                 {item.summary}
               </p>
-              <p className="mt-2.5 text-sm leading-[1.65] text-ink-muted">
+              <p className="mt-2.5 text-pretty text-sm leading-[1.65] text-ink-muted">
                 {item.detail}
               </p>
             </div>

@@ -70,7 +70,7 @@ export function InteractiveSkillLab({ data }: InteractiveSkillLabProps) {
       {/* Interactive Stack Explorer */}
       <div className="rounded-xl border border-line bg-[#0E1219]/90 p-5 sm:p-6">
         <div>
-          <h3 className="text-lg font-semibold tracking-tight text-ink sm:text-xl">
+          <h3 className="text-balance text-lg font-semibold tracking-tight text-ink sm:text-xl">
             {data.labTitle}
           </h3>
           <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">
@@ -82,7 +82,7 @@ export function InteractiveSkillLab({ data }: InteractiveSkillLabProps) {
         <div
           role="tablist"
           aria-label={data.labTitle}
-          className="mt-5 flex flex-wrap gap-1.5 rounded-lg border border-line bg-[#07090D] p-1"
+          className="mt-5 flex flex-wrap gap-1.5 border-b border-line pb-3"
         >
           {data.categories.map((category, index) => {
             const active = category.id === activeCategory.id;
@@ -109,7 +109,7 @@ export function InteractiveSkillLab({ data }: InteractiveSkillLabProps) {
                 {active && (
                   <motion.span
                     layoutId="skill-category-pill"
-                    transition={{ type: "spring", stiffness: 360, damping: 28 }}
+                    transition={{ duration: 0.22, ease: [0.2, 0.8, 0.2, 1] }}
                     className="absolute inset-0 rounded-md bg-[#38BDF8]"
                     aria-hidden="true"
                   />
@@ -153,7 +153,7 @@ export function InteractiveSkillLab({ data }: InteractiveSkillLabProps) {
           {/* Active Tool Inspector */}
           <div
             aria-live="polite"
-            className="mt-5 rounded-lg border border-line bg-[#07090D]/80 p-4 sm:p-5"
+            className="mt-5 border-t border-line pt-5"
           >
             <AnimatePresence mode="wait">
               <motion.div
@@ -167,11 +167,11 @@ export function InteractiveSkillLab({ data }: InteractiveSkillLabProps) {
                   <p className="font-mono text-base font-semibold text-[#38BDF8]">
                     {activeTool.name}
                   </p>
-                  <span className="rounded border border-line bg-[#141A24] px-2.5 py-1 font-mono text-xs text-ink-muted">
+                  <span className="font-mono text-xs text-ink-subtle">
                     {activeTool.context}
                   </span>
                 </div>
-                <p className="mt-2.5 text-sm leading-relaxed text-ink">
+                <p className="mt-2.5 max-w-[43ch] text-pretty text-sm leading-relaxed text-ink">
                   {activeTool.summary}
                 </p>
               </motion.div>
