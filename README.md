@@ -24,4 +24,4 @@ pnpm build
 
 ## Deploy to Vercel
 
-Import `https://github.com/giovotam2491/portfolio` on Vercel (`https://vercel.com/new/import?s=https://github.com/giovotam2491/portfolio`). Vercel detects Next.js and `pnpm-lock.yaml` automatically with zero extra configuration.
+Import `https://github.com/tainguyen6909/portfolio` on Vercel (`https://vercel.com/new/import?s=https://github.com/tainguyen6909/portfolio`). Vercel detects Next.js and `pnpm-lock.yaml` automatically with zero extra configuration.
